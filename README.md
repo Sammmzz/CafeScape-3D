@@ -18,5 +18,15 @@ Dunia kafe 3D interaktif dua lantai berbasis Three.js dengan kontrol kamera, mod
 
    -- untuk menjalankan projek
    npm run dev
+
+   ---
+
+## Kontributor
+
+Terima kasih kepada semua pihak yang telah berkontribusi dalam pengembangan project CafeScape-3D.
+
+- **Kamilrizki** – Kontributor pengembangan project.
+- **Sammmzzz** – Kontributor project.
+- **Risyana16** – Kontributor project.
    
     
